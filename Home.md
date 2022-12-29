@@ -1,5 +1,3 @@
-# Welcome to the sqltools wiki!
-
 ## Maven Repo
 
 `<!-- https://mvnrepository.com/artifact/com.rafaeldakaj/sqltools -->`<br> 
